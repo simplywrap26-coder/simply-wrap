@@ -15,11 +15,11 @@ export default function ProductCard({ product }: { product: Product }) {
         {onSale && <span className="absolute left-3 top-3 rounded-full bg-ink px-3 py-1 text-xs text-paper">Sale</span>}
         {!product.availableForSale && <span className="absolute left-3 top-3 rounded-full bg-paper px-3 py-1 text-xs">Sold out</span>}
       </div>
-      <div className="mt-4 flex items-baseline justify-between gap-3 px-1">
-        <h3 className="text-sm font-medium">{product.title}</h3>
-        <p className="shrink-0 text-sm">
-          {onSale && <span className="mr-2 text-stone line-through">{formatMoney(product.compareAtPrice!)}</span>}
-          {formatMoney(product.price)}
+      <div className="mt-4 px-1">
+        <h3 className="text-sm font-medium leading-snug [overflow-wrap:anywhere]">{product.title}</h3>
+        <p className="mt-1 flex flex-wrap items-baseline gap-x-2 text-sm">
+          <span>{formatMoney(product.price)}</span>
+          {onSale && <span className="text-stone line-through">{formatMoney(product.compareAtPrice!)}</span>}
         </p>
       </div>
     </Link>

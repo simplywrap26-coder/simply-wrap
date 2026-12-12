@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 import type { Cart } from '../types';
 import * as api from '../services/cart';
 
-const KEY = 'simplywrap.cartId';
+const KEY = 'sazvio.cartId';
 const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
 const write = (v: string | null) => { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch { /* private mode */ } };
 

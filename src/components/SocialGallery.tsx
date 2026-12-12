@@ -11,7 +11,7 @@ export default function SocialGallery() {
   return (
     <section className="mx-auto max-w-7xl px-5 pt-24">
       <div className="mb-10 flex items-end justify-between">
-        <h2 className="font-display text-4xl md:text-5xl">Follow along</h2>
+        <h2 className="font-display text-3xl md:text-5xl">Follow along</h2>
         {profile && <a href={profile} rel="noopener noreferrer" className="text-sm underline underline-offset-4">Instagram</a>}
       </div>
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-6">

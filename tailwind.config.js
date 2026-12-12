@@ -7,7 +7,7 @@ export default {
       animation: { marquee: 'marquee 30s linear infinite' },
       colors: {
         paper: '#FAF8F5',   // warm white
-        ink: '#232323',     // charcoal text
+        ink: '#0f3729',     // charcoal text
         stone: '#6F6B66',   // secondary text
         sand: '#E9E1D6',    // soft beige
         mist: '#D9D6D1',    // soft grey

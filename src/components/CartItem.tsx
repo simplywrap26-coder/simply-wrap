@@ -14,8 +14,8 @@ export default function CartItem({ line, busy, onQty, onRemove, onNavigate }: Pr
       </div>
       <div className="flex-1 text-sm">
         <div className="flex justify-between gap-3">
-          <Link to={`/products/${line.productHandle}`} onClick={onNavigate} className="font-medium">{line.productTitle}</Link>
-          <p>{formatMoney(line.total)}</p>
+          <Link to={`/products/${line.productHandle}`} onClick={onNavigate} className="min-w-0 break-words font-medium">{line.productTitle}</Link>
+          <p className="shrink-0">{formatMoney(line.total)}</p>
         </div>
         {visible.map((a) => (<p key={a.key} className="mt-0.5 text-stone">{a.key}: {a.value}</p>))}
         <div className="mt-3 flex items-center justify-between">

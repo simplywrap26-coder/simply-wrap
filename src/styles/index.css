@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 @layer base {
-  body { @apply bg-paper font-sans text-ink antialiased; }
+  body { @apply overflow-x-clip bg-paper font-sans text-ink antialiased; }
   :focus-visible { @apply outline outline-2 outline-offset-2 outline-ink; }
 }
 @layer components {

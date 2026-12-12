@@ -16,8 +16,8 @@ export default function Collection({ handleOverride, fallbackTitle }: { handleOv
   const title = fallbackTitle ?? meta?.title ?? 'Collection';
   return (
     <section className="mx-auto max-w-7xl px-5 py-14">
-      <title>{`${title} | Simply Wrap`}</title>
-      <h1 className="font-display text-5xl">{title}</h1>
+      <title>{`${title} | Sazvio`}</title>
+      <h1 className="font-display text-4xl md:text-5xl">{title}</h1>
       {!fallbackTitle && meta?.description && <p className="mt-3 max-w-xl text-stone">{meta.description}</p>}
       <div className="mt-10"><ProductListing key={handle} fetchPage={fetchPage} /></div>
     </section>

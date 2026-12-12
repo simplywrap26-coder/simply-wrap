@@ -9,7 +9,7 @@ export default function CollectionTiles() {
   if (items.length === 0) return null;
   return (
     <section className="mx-auto max-w-7xl px-5 pt-24">
-      <h2 className="mb-10 font-display text-4xl md:text-5xl">Shop by style and finish</h2>
+      <h2 className="mb-10 font-display text-3xl md:text-5xl">Shop by style and finish</h2>
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
         {items.map((c) => (
           <li key={c.id}>

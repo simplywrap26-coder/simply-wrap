@@ -12,8 +12,8 @@ export default function ShopAll() {
   if (allHandle) return <Collection handleOverride={allHandle} fallbackTitle="Shop all wraps" />;
   return (
     <section className="mx-auto max-w-7xl px-5 py-14">
-      <title>Shop all wraps | Simply Wrap</title>
-      <h1 className="mb-10 font-display text-5xl">Shop all wraps</h1>
+      <title>Shop all wraps | Sazvio</title>
+      <h1 className="mb-10 font-display text-4xl md:text-5xl">Shop all wraps</h1>
       <ProductListing fetchPage={fetchPage} />
     </section>
   );

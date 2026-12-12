@@ -9,7 +9,7 @@ export default function Reviews() {
   if (items.length === 0) return null;
   return (
     <section className="mx-auto max-w-7xl px-5 pt-24">
-      <h2 className="mb-10 font-display text-4xl md:text-5xl">What customers say</h2>
+      <h2 className="mb-10 font-display text-3xl md:text-5xl">What customers say</h2>
       <ul className="flex snap-x gap-4 overflow-x-auto pb-4">
         {items.map((r, i) => {
           const rating = Math.min(5, Math.max(1, Number(r.rating) || 5));

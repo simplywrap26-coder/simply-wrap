@@ -25,9 +25,9 @@ function Row({ title, sort, reverse = false }: { title: string; sort: 'BEST_SELL
   const { data, loading, error } = useAsync(() => getProducts({ first: 8, sortKey: sort, reverse }), []);
   return (
     <section className="mx-auto max-w-7xl px-5 pt-24">
-      <div className="mb-10 flex items-end justify-between">
-        <h2 className="font-display text-4xl md:text-5xl">{title}</h2>
-        <Link to="/shop" className="text-sm underline underline-offset-4">View all</Link>
+      <div className="mb-10 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <h2 className="font-display text-3xl md:text-5xl">{title}</h2>
+        <Link to="/shop" className="shrink-0 whitespace-nowrap text-sm underline underline-offset-4">View all</Link>
       </div>
       {loading && <LoadingSpinner />}
       {error && <ErrorMessage message={error} />}
@@ -43,7 +43,7 @@ function FeaturedRow() {
   if (!data || data.page.items.length === 0) return null;
   return (
     <section className="mx-auto max-w-7xl px-5 pt-24">
-      <h2 className="mb-10 font-display text-4xl md:text-5xl">Featured wraps</h2>
+      <h2 className="mb-10 font-display text-3xl md:text-5xl">Featured wraps</h2>
       <ProductGrid products={data.page.items} />
     </section>
   );
@@ -53,7 +53,7 @@ function DefaultHero() {
   return (
       <section className="px-3 pt-3">
         <div className="relative overflow-hidden rounded-[2rem] bg-ink text-paper">
-          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle_at_85%_15%,#6F6B66_0%,transparent_45%),radial-gradient(circle_at_10%_90%,#3a3835_0%,transparent_40%)]" />
+          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle_at_85%_15%,#2f6b55_0%,transparent_45%),radial-gradient(circle_at_10%_90%,#164a39_0%,transparent_40%)]" />
           <div aria-hidden className="absolute right-10 top-1/2 hidden h-[440px] w-[210px] -translate-y-1/2 rotate-6 rounded-[2.6rem] bg-gradient-to-br from-sand to-mist shadow-2xl md:block lg:right-32">
             <div className="m-4 h-16 w-16 rounded-2xl bg-ink/80" />
           </div>
@@ -78,7 +78,7 @@ export default function Home() {
   const promoBanners = (banners.data ?? []).filter((b) => b.placement === 'promo');
   return (
     <>
-      <title>Simply Wrap | A new look for your phone</title>
+      <title>Sazvio | A new look for your phone</title>
       {heroBanners.length > 0 ? <BannerCarousel banners={heroBanners} /> : <DefaultHero />}
 
       <section className="mx-auto max-w-7xl px-5 pt-20">
@@ -101,7 +101,7 @@ export default function Home() {
       <SocialGallery />
 
       <section className="mx-auto max-w-7xl px-5 pt-24">
-        <h2 className="mb-10 font-display text-4xl md:text-5xl">Why Simply Wrap</h2>
+        <h2 className="mb-10 font-display text-3xl md:text-5xl">Why Sazvio</h2>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {perks.map(({ icon: Icon, title, text }) => (
             <li key={title} className="rounded-3xl bg-sand/60 p-7">
@@ -113,7 +113,7 @@ export default function Home() {
         </ul>
       </section>
       <section className="mx-auto max-w-3xl px-5 pt-24">
-        <h2 className="mb-8 font-display text-4xl md:text-5xl">Questions</h2>
+        <h2 className="mb-8 font-display text-3xl md:text-5xl">Questions</h2>
         <div className="divide-y divide-mist rounded-2xl border border-mist px-5">
           {faqs.slice(0, 3).map(([q, a]) => (<details key={q} className="py-4"><summary className="cursor-pointer font-medium">{q}</summary><p className="mt-3 text-stone">{a}</p></details>))}
         </div>

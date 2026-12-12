@@ -11,7 +11,7 @@ export default function Footer() {
     <footer className="mt-24 bg-ink text-paper">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:grid-cols-4">
         <div>
-          <p className="font-display text-3xl">Simply Wrap</p>
+          <img src={`${import.meta.env.BASE_URL}logo-horizontal-light.png`} alt="Sazvio" className="h-12 w-auto" />
           <p className="mt-4 max-w-xs text-sm text-paper/60">Premium vinyl wraps that let you express your style while protecting your phone.</p>
         </div>
         {cols.map((c) => (
@@ -23,7 +23,7 @@ export default function Footer() {
           </nav>
         ))}
       </div>
-      <p className="border-t border-paper/10 py-6 text-center text-xs text-paper/50">© {new Date().getFullYear()} Simply Wrap. All logos and trademarks belong to their owners.</p>
+      <p className="border-t border-paper/10 py-6 text-center text-xs text-paper/50">© {new Date().getFullYear()} Sazvio. All logos and trademarks belong to their owners.</p>
     </footer>
   );
 }

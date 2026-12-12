@@ -20,7 +20,7 @@ export default function Contact() {
     if (!email) { setNote('Contact email is not configured. Set VITE_CONTACT_EMAIL.'); return; }
     // No backend here: this opens the visitor's email app. Swap for a serverless endpoint or a form service later.
     const body = `${v.message}\n\nFrom: ${v.name} (${v.email})`;
-    window.location.href = `mailto:${email}?subject=${encodeURIComponent('Simply Wrap enquiry')}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:${email}?subject=${encodeURIComponent('Sazvio enquiry')}&body=${encodeURIComponent(body)}`;
     setNote('Your email app should open with your message ready to send.');
   };
 

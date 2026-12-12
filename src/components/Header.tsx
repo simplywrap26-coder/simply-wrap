@@ -28,7 +28,7 @@ export default function Header({ cartCount = 0, onCartClick }: { cartCount?: num
         <button className="md:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
-        <Link to="/" className="font-display text-2xl">Simply Wrap</Link>
+        <Link to="/" aria-label="Sazvio home"><img src={`${import.meta.env.BASE_URL}logo-horizontal.png`} alt="Sazvio" className="h-10 w-auto" /></Link>
         <nav aria-label="Main" className="hidden items-center gap-7 text-sm md:flex">
           {links.slice(0, 2).map((l) => (
             <NavLink key={l.to} to={l.to} className={({ isActive }) => `transition-colors hover:text-ink ${isActive ? 'text-ink' : 'text-stone'}`}>{l.label}</NavLink>

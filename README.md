@@ -1,4 +1,4 @@
-# Simply Wrap (Vite + React + TypeScript + Shopify Storefront API)
+# Sazvio (Vite + React + TypeScript + Shopify Storefront API)
 
 ## Run
 1. `npm install`

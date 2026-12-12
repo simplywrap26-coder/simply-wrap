@@ -41,7 +41,7 @@ export default function ProductPage() {
   if (error) return <ErrorMessage message={error} />;
   if (!p) return (
     <section className="mx-auto max-w-3xl px-5 py-24">
-      <h1 className="font-display text-5xl">Wrap not found</h1>
+      <h1 className="font-display text-4xl md:text-5xl">Wrap not found</h1>
       <p className="mt-4 text-stone">It may have been unpublished. <Link to="/shop" className="underline">Browse all wraps</Link>.</p>
     </section>
   );
@@ -63,13 +63,13 @@ export default function ProductPage() {
 
   return (
     <>
-      <title>{`${p.title} | Simply Wrap`}</title>
+      <title>{`${p.title} | Sazvio`}</title>
       <meta name="description" content={p.description.slice(0, 155)} />
       <ProductJsonLd p={p} />
       <section className="mx-auto grid max-w-7xl gap-12 px-5 py-12 md:grid-cols-2">
         <ProductGallery images={p.images} title={p.title} />
         <div className="md:sticky md:top-24 md:self-start">
-          <h1 className="font-display text-5xl leading-tight">{p.title}</h1>
+          <h1 className="font-display text-4xl md:text-5xl leading-tight">{p.title}</h1>
           <p className="mt-3 text-lg">
             {onSale && <span className="mr-3 text-stone line-through">{formatMoney(p.compareAtPrice!)}</span>}
             {formatMoney(p.price)}
